@@ -23,5 +23,5 @@ yarn-debug.log*
 yarn-error.log*
 .yarn
 
-.env*
 !.env.example
+config.bat
